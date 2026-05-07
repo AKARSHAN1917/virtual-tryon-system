@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+venv/
+.env
+.conda/
+
+# Node
+node_modules/
+
+# ML checkpoints
+*.pth
+*.pt
+*.pkl
+*.ckpt
+*.onnx
+
+# Large model folders
+rtv_ckpts/
+checkpoints/
+weights/
+models/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
